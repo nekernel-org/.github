@@ -1,4 +1,6 @@
-# Ne.app:
+# Open Source @ Ne.app
+
+The one, and only official and maintained organization by Ne.app.
 
 ## Get Started:
 
