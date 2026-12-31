@@ -1,8 +1,8 @@
-# Ne.app's Mirrors:
-
-This organization holds week delayed OS components repositories from Ne.app.
+# Ne.app:
 
 ## Get Started:
+
+Here are instructions to get started with Ne.app's OS stack and other libraries:
 
 ### Documentation:
 
