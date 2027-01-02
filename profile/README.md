@@ -1,4 +1,4 @@
-# Open Source @ Ne.app
+# Open Kernel Project
 
 The one, and only official and maintained organization by Ne.app.
 
